@@ -10,7 +10,9 @@ Socialno podjetje (kratica so.p.) spodbuja socialne inovacije, zagotavlja dodatn
 mesta ter možnosti zaposlovanja najbolj ranljivih skupin ljudi na trgu dela. Glavni namen
 socialnega podjetništva je, da zaposli osebe in jih usposobi tako, da v okviru socialnega
 podjetništva samostojno ustvarjajo prihodke, čeprav ustvarjanje dobička ni osnovi cilj
-dejavnosti. Dejavnosti socialnega podjetništva, se lahko opravljajo na vseh gospodarskih in
+dejavnosti. 
+
+Dejavnosti socialnega podjetništva, se lahko opravljajo na vseh gospodarskih in
 negospodarskih področjih. Nekatere izmed teh so področja: socialnega, družinskega varstva
 in varstva invalidov, zdravja, zaposlovanja in poklicnega usposabljanja oseb, ekološke
 proizvodnje hrane, uporabe obnovljivih virov, turizma, trgovine, kulture in drugih.
